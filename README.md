@@ -21,7 +21,7 @@ Passionate about making AI part of real, working products.
 
 ## ⚡ About me
 
-I build web products across the whole path — React and Next.js interfaces up front,
+I build products across the whole path — React and Next.js interfaces up front,
 Node.js and Python services behind them, and the databases, containers, and servers
 that keep them running.
 
@@ -35,7 +35,7 @@ and structure that scales without slowing down.
 
 - 🏎️ Current seat: Full-Stack Developer @ **Mingalar Mon Group**
 - 🧠 Into: RAG · LangChain · MCP · deep learning
-- 📍 Myanmar · BSc Computer Science (Pyay)
+- 📍 Myanmar · Bachelor of Computer Science (UCSP)
 
 ---
 
